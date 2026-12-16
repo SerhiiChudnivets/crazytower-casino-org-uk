@@ -19,7 +19,7 @@
       "seoDescription": "Explore Crazy Tower Casino UK. Play real-money slots, live tables, and claim generous welcome bonus offers with fast deposit and withdrawal methods.",
       "htmlHead": "<meta name=\"google-site-verification\" content=\"o_LtQIY8qbeJPYRWed52S0ACtxAOVddnnJKq4spvisM\" />\n<link rel=canonical href=https://crazytower-casino.org.uk/>\n<link rel=alternate hreflang=x-default href=https://crazytower-casino.org.uk/>\n<link rel=alternate hreflang=en-gb href=https://crazytower-casino.org.uk/gb/>\n<meta property=\"og:locale\" content=\"en-GB\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:title\" content=\"CrazyTower Casino | Play Slots & Live Tables in the UK\">\n<meta property=\"og:description\" content=\"Explore Crazy Tower Casino UK. Play real-money slots, live tables, and claim generous welcome bonus offers with fast deposit and withdrawal methods.\">\n<meta property=\"og:url\" content=\"crazytower-casino.org.uk\">\n<meta property=\"og:site_name\" content= \"CrazyTower Casino\">",
       "gptPrompt": "",
-      "heroTitle": "CrazyTower Casino - Official Site",
+      "heroTitle": "CrazyTower Casino",
       "heroSubtitle": "Welcome Bonus",
       "heroBadge": "Crazy Tower – Play the Best Online Slots",
       "ctaText": "Claim",
@@ -96,7 +96,7 @@
       "globalReviewSet": null,
       "popup_text": "Bonus 100% up to £3000 + 100 FS",
       "popup_logo": "/uploads/2c485143de2237c104e5ad7934e73175.webp",
-      "hero_title": "CrazyTower Casino - Official Site",
+      "hero_title": "CrazyTower Casino",
       "hero_subtitle": "Welcome Bonus",
       "hero_image": "/uploads/c098220d859d49a0356f92c00f0a918a.webp",
       "seo_title": "CrazyTower Casino | Play Slots & Live Tables in the UK",
@@ -160,7 +160,7 @@
   "seo_description": "Explore Crazy Tower Casino UK. Play real-money slots, live tables, and claim generous welcome bonus offers with fast deposit and withdrawal methods.",
   "redirect_site": null,
   "class_salt": null,
-  "hero_title": "CrazyTower Casino - Official Site",
+  "hero_title": "CrazyTower Casino",
   "hero_subtitle": "Welcome Bonus",
   "hero_badge": "Crazy Tower – Play the Best Online Slots",
   "cta_text": "Claim",
@@ -358,8 +358,8 @@
     }
   ],
   "url": "crazytower-casino.org.uk",
-  "_generated_at": "2026-12-16T14:50:03.582Z",
+  "_generated_at": "2026-12-16T14:55:40.245Z",
   "_version": "1.0.0",
-  "_last_deploy": "2026-12-16T14:50:04.449Z",
-  "_deploy_trigger": "cr5nmi"
+  "_last_deploy": "2026-12-16T14:55:41.116Z",
+  "_deploy_trigger": "bypof"
 }
